@@ -1,0 +1,1 @@
+* `docker-compose run --rm composer create-project --prefer-dist laravel/laravel .`: Creare a laravel project in its working directory (that is a bind mount to src)
